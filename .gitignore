@@ -1,0 +1,104 @@
+# ========================
+# Build system artifacts
+# ========================
+bin/
+bin-int/
+Bin/
+build/
+Build/
+out/
+Out/
+intermediate/
+obj/
+Obj/
+temp/
+Temp/
+*.make
+*.makefile
+*.ninja
+*.sln
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.vcxproj*
+*.csproj*
+*.user
+*.suo
+*.ipch
+*.db
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+*.pdb
+*.ilk
+
+# ========================
+# Premake5-generated files
+# ========================
+Makefile
+*.make
+*.workspace
+*.project
+*.solution
+*.vcxproj*
+*.filters
+*.sln
+
+# ========================
+# Visual Studio folders
+# ========================
+.vs/
+*.vspscc
+*.vssscc
+
+# ========================
+# OS / Environment
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Python tools (if using Python scripts)
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv/
+env/
+venv/
+
+# ========================
+# Logs & temp files
+# ========================
+*.log
+*.tmp
+*.bak
+*.old
+
+# ========================
+# Other IDEs/editors
+# ========================
+.idea/
+*.code-workspace
+*.vscode/
+
+# ========================
+# Ignore generated files from external tools
+# ========================
+*.generated.*
+*.g.*
+*.moc.*
+
+# ========================
+# Ignore archives
+# ========================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
